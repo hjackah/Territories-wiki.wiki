@@ -5,3 +5,5 @@ But the new way is from harvesting from flowers
 
 When you shift right click on a flower it will open up a menu
 ![drghdrgCapture](https://github.com/hjackah/Territories-wiki/assets/165118619/79b2acc0-2d0f-4fdf-92da-90f8e3045242)
+Double click on the string and then hold down the flower until you get the piece of string
+(there is currently a bug where you need to alternate flowers. I am working on fixing it)
