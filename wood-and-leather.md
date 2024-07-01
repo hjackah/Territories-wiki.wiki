@@ -1,2 +1,7 @@
 To start your entire journey, you need to make wooden tools. The recipe is not too different and the method is not too different.
 
+The biggest and only change with making wooden tools Is you need to get string You can get string by killing spiders, breaking cobwebs
+But the new way is from harvesting from flowers
+
+When you shift right click on a flower it will open up a menu
+![drghdrgCapture](https://github.com/hjackah/Territories-wiki/assets/165118619/79b2acc0-2d0f-4fdf-92da-90f8e3045242)
