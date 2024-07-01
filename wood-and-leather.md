@@ -11,3 +11,5 @@ Double click on the string and then hold down the flower until you get the piece
 (there is currently a bug where you need to alternate flowers. I am working on fixing it)
 
 ### **STONE**
+To make stone tools it’s similar to wood, but you need leather rope
+(in the crafting menu. It shows up as brown dye)
