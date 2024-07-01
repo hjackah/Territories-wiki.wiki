@@ -25,3 +25,5 @@ fter you get leather, you need to combine string and leather like this
 ![~!!!!Capture](https://github.com/hjackah/Territories-wiki/assets/165118619/30ab1c9f-fde9-4337-9d74-a75e2123327c)
 
 Now that you have leather rope, you make stone tools, just like wooden tools
+
+![!!!@Capture](https://github.com/hjackah/Territories-wiki/assets/165118619/fa64ca69-be9b-4cef-8666-39c95ed51e58)
