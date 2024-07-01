@@ -1,5 +1,5 @@
 To start your entire journey, you need to make wooden tools. The recipe is not too different and the method is not too different.
-
+### **WOOD**
 The biggest and only change with making wooden tools Is you need to get string You can get string by killing spiders, breaking cobwebs
 But the new way is from harvesting from flowers
 
@@ -9,3 +9,5 @@ When you shift right click on a flower it will open up a menu
 Double click on the string and then hold down the flower until you get the piece of string
 
 (there is currently a bug where you need to alternate flowers. I am working on fixing it)
+
+**### STONE**
