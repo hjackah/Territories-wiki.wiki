@@ -15,6 +15,7 @@ To make stone tools it’s similar to wood, but you need leather rope
 (in the crafting menu. It shows up as brown dye)
  
 First to make it you need leather, you can get leather from cows, horses and bunnies
+
 But the new way is smelting rotten flesh in the blast furnace
 
 ![Cdawdapture](https://github.com/hjackah/Territories-wiki/assets/165118619/e050211c-aa05-4018-be34-7573e7cc1ce9)
