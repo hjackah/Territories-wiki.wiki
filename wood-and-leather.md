@@ -20,7 +20,7 @@ But the new way is smelting rotten flesh in the blast furnace
 
 ![Cdawdapture](https://github.com/hjackah/Territories-wiki/assets/165118619/e050211c-aa05-4018-be34-7573e7cc1ce9)
 
-fter you get leather, you need to combine string and leather like this
+after you get leather, you need to combine string and leather like this
 
 ![~!!!!Capture](https://github.com/hjackah/Territories-wiki/assets/165118619/30ab1c9f-fde9-4337-9d74-a75e2123327c)
 
