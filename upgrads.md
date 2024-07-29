@@ -5,11 +5,11 @@ First, you can add more upgrade slots to the item with the following recipes, up
 Most upgrades can be applied up to 5 times, they do stack!
 
 ## All the upgrades
-### Anything
+## Anything
 
 Durable adds +5% (effective) durability to all your equipped items. (anything)
 
-### Tools
+## Tools
 
 Energized adds +1 Mining Power to the item, making it mine blocks faster. For reference, Wood has 2, Iron has 6, Gold has 12.
 
@@ -19,7 +19,7 @@ Prospector adds +1 Mining Luck to the item. Luck currently has no effect on bloc
  
 Depth Affinity allows your pickaxe to mine deepslate at the same speed as stone. (pickaxes only)
 
-### Weapons
+## Weapons
 
 Bleeding adds +5% bleeding chance to the item.
 
@@ -55,7 +55,7 @@ Elongated adds +0.25 blocks of attack reach to the item. (melee weapons only)
 
 Utilized adds -10% ammo consumption to the item. (bows and crossbows only)
 
-### Armor
+## Armor
 
 Immunized adds +1 immunity to the item. Immunity refers to the amount of game ticks you are immune to damage for after taking damage. Since 20 ticks = 1 second, each 1 immunity grants you 0.05s of extra immunity. (armors)
 
