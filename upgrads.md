@@ -86,18 +86,21 @@ Awareness adds +10% crit damage resistance to the item, causing critical hits to
 
 Temperance adds +10% stun resistance to the item, reducing the durations of stuns. (armors)
 
+### leggings
 
 Stealthiness adds +10% stealth speed to the item. (leggings only)
 
 
 Athleticism adds +10% sprint speed to the item. (leggings only)
 
+### boots 
 
 Multi-jumping adds +1 mid-air jump to the item. Can be applied up to 3 times. (boots only)
 
 
 Leaping adds +50% jump height to the item. (boots only)
 
+### chestplates 
 
 Inferno adds +20% fire damage to the item. (chestplates only)
 
@@ -116,6 +119,7 @@ Deadly adds +20% necrotic damage to the item. (chestplates only)
 
 Fury adds +5% damage to the item. (chestplates only)
 
+### helmets 
 
 Blacksmith adds +10 smithing skill to the item. (helmets only)
 
