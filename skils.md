@@ -37,38 +37,6 @@ Smithing is a resource-expensive skill to level up, but the first levels go by f
 Perks
 In the Lite configuration Smithing only offers generic quality improvements for your crafted equipment, as well as a couple new recipes. Leveling Smithing allows you to craft your own Tridents and Elytras.
 
-❗ Classic, Plus, and Immersive
-These configuration presets also allow you to tinker your tools further by improving its stats or adding certain upgrades to them.
-Tinkering also grants more Smithing EXP based on the expensiveness of the ingredient
-
-## Enchanting 🎇
-See [Indepth Enchanting](https://github.com/Athlaeos/ValhallaMMO/wiki/Indepth-Skills:-Enchanting)
-
-
-Description
-Enchanting is your proficiency in... Enchanting. The higher your skill in enchanting, the higher enchantment levels you are able to achieve. Eventually your enchantments will break vanilla boundaries.
-
-How to gain EXP
-You get experience through enchanting items. EXP is based on the rarity of these enchantments and their level. For example, Thorns III gives far more experience than Sharpness III.
-You also get higher experience for higher levels. For example, getting Sharpness I three times rewards less EXP than getting Sharpness III in 1 go.
-Lastly, you get experience for each EXP orb you spent.
-
-Special Notes
-❗ Enchanting experience is reduced greatly if you kill a lot of hyper-farmable mobs, such as Endermen, Guardians, Zombified Piglins.
-I am aware there are other farms that avoid this debuff, I haven't implemented a better fix for it yet.
-
-Tips
-Even level 30 enchantments will have their strength greatly reduced, and so it is not recommended to level enchanting with 3rd level enchantments in the early game.
-To save on experience, I recommend using 1st-2nd level enchantments until around level 50-ish.
-
-Perks
-Enchanting offers general skill improvements allowing you to get higher enchantments, as well as some utility stats like Experience Consumption Reduction (spend less EXP while enchanting), Lapis Consumption Reduction, Skill EXP Increase, Experience Orb Increase, etc.
-
-Abilities:
-> Hexblade
-Usage: Swap Hand while holding a weapon to toggle
-Description: Converts a fraction of your damage into higher, elemental damage. The damage type can be chosen and switched at a later time. Each hit with Hexblade active will cost a small amount of experience orbs
-
 ## Alchemy ⚗
 See [Indepth Alchemy](https://github.com/Athlaeos/ValhallaMMO/wiki/Indepth-Skills:-Alchemy)
 
