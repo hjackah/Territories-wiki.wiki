@@ -2,7 +2,7 @@ NewGame+
 Each skill (except power) has an additional perk that allows you to reset that skill. In exchange you get some permanent stats for that skill and you get your skill points refunded, but also have EXP gain for that skill reduced a bit so your next run will be a bit harder. This also allows for a higher power level since you get to level skills again.
 This is known as New Game+ (NG)
 
-Power 💥
+## Power 💥
 Description
 Power represents the player's total progression through ValhallaMMO.
 
@@ -15,7 +15,7 @@ Leveling up in Power is the only way to get Skill Points, which are needed to un
 Perks
 The Power skill mostly just offers generic stat improvements, such as Luck, Damage, Health Regeneration, etc.
 
-Smithing 🛠
+## Smithing 🛠
 See [Indepth Smithing](https://github.com/Athlaeos/ValhallaMMO/wiki/Indepth-Skills:-Smithing)
 
 
@@ -41,7 +41,7 @@ In the Lite configuration Smithing only offers generic quality improvements for 
 These configuration presets also allow you to tinker your tools further by improving its stats or adding certain upgrades to them.
 Tinkering also grants more Smithing EXP based on the expensiveness of the ingredient
 
-Enchanting 🎇
+## Enchanting 🎇
 See [Indepth Enchanting](https://github.com/Athlaeos/ValhallaMMO/wiki/Indepth-Skills:-Enchanting)
 
 
@@ -69,7 +69,7 @@ Abilities:
 Usage: Swap Hand while holding a weapon to toggle
 Description: Converts a fraction of your damage into higher, elemental damage. The damage type can be chosen and switched at a later time. Each hit with Hexblade active will cost a small amount of experience orbs
 
-Alchemy ⚗
+## Alchemy ⚗
 See [Indepth Alchemy](https://github.com/Athlaeos/ValhallaMMO/wiki/Indepth-Skills:-Alchemy)
 
 
@@ -93,7 +93,7 @@ Abilities:
 Usage: In your inventory, drag and drop a potion onto another with right-click.
 Description: Potion merge allows you, as the name implies, to combine the effects of two potions into one. The potion will suffer a small reduction in duration when this is done.
 
-Mining ⛏
+## Mining ⛏
 Description
 Mining is your proficiency in resource gathering from rock and ores. The higher your skill in mining, the more resources you'll be able to extract from them. Mining also offers buffs to blast mining, making them a far more useful and beneficial method of resource gathering.
 
@@ -112,7 +112,7 @@ Description: Instantly mines a single cluster of blocks. Blocks must be touching
 Usage: Sneak and right-click while holding a pickaxe
 Description: Briefly grants you a significant boost to mining speed. Has a cooldown
 
-Woodcutting 🪓
+## Woodcutting 🪓
 Description
 The higher your skill in woodcutting, the more resources you'll be able to extract from forests. Woodcutting also enables you to build more cheaply and rewards you with golden and crystal apples.
 
@@ -127,7 +127,7 @@ Abilities:
 Usage: Sneak while cutting the base of a tree
 Description: Instantly cuts down a tree, and rapidly decays its leaves afterwards.
 
-Digging 🌍
+## Digging 🌍
 Description
 The higher your skill in digging, the more resources you'll be able to extract from grounds and sands. Digging also enables an alternative method of getting certain non-renewable resources, and much more accessible archaeology.
 
@@ -140,7 +140,7 @@ Digging offers drop multipliers, digging speed, random rare drops from the earth
 Abilities:
 >No active abilities
 
-Farming 🌾
+## Farming 🌾
 Description
 Farming is your proficiency in farming and lifestock keeping. The higher your skill in farming, the more food you'll be able to extract from crops and animals.
 
@@ -158,7 +158,7 @@ Description: A quality-of-life perk that allows you to harvest and replant a cro
 Usage: Sneak-right-click on a crop
 Description: Harvests a large field of crops almost instantly
 
-Fishing 🐟
+## Fishing 🐟
 Description
 Fishing is your proficiency i- do I really need to explain this any more? The higher the skill the faster you fish, the more you catch, the less junk you fish up, etc.
 
@@ -169,7 +169,7 @@ Perks
 Fishing offers luck, speed, experience orb multipliers, equipment fishing and salvaging.
 Fished equipment is typically not of great quality, but can be salvaged as an alternative means for renewable resources.
 
-Light Weapons ⚔
+## Light Weapons ⚔
 Description
 Light Weapons is your proficiency in fighting using light weaponry. The higher your skill in light weapons, the more damage you'll deal with them. Light weapons are the most defensive weapon class among light and heavy weapons, benefit from high attack speed, but lower damage.
 
@@ -192,7 +192,7 @@ Description: After activation, if you get hit by a melee attack or projectile in
 Usage: Drag-and-drop a potion onto a light weapon in your inventory using right-click
 Description: Applies the given potion effect to the weapon, allowing it to inflict damaged entities with said potion effect for a couple of hits. Effects are greatly reduced in duration.
 
-Heavy Weapons ⚒
+## Heavy Weapons ⚒
 Description
 Heavy Weapons is your proficiency in fighting using heavy weaponry. The higher your skill in heavy weapons, the more damage you'll deal with them. Heavy weapons are the most offensive weapon class among light and heavy weapons, benefit from high damage and knockback, but suffer in terms of attack speed.
 
@@ -211,7 +211,7 @@ Abilities:
 Usage: Drag-and-drop a potion onto a heavy weapon in your inventory using right-click
 Description: Applies the given potion effect to the weapon, allowing it to inflict damaged entities with said potion effect for a couple of hits. Effects are greatly reduced in duration.
 
-Archery 🏹
+## Archery 🏹
 Description
 Archery is your proficiency in ranged combat. The higher your skill in archery, the more damage you'll deal with bows and crossbows and the more accurate you can shoot. Archery is one of the hardest classes to get started in due to decreased accuracy, but offer some of the highest ranged damage numbers once leveled.
 
@@ -232,7 +232,7 @@ Abilities:
 Usage: Shift-Left click with a (cross)bow
 Description: Grants you a number of charges. Shooting an arrow spends a charge and grants the shot additional damage, velocity, piercing, knockback, or other buffs.
 
-Light Armor 🔹
+## Light Armor 🔹
 Description
 Light Armor represents how well you are able to protect yourself using less protective, but lighter armor. Light Armor doesn't slow you down as much as Heavy Armor and is better for the player that prefers staying mobile and being able to get away from situations easier, but is less effective against damage protection.
 
@@ -250,7 +250,7 @@ Abilities:
 Usage: Passive
 Description: When your health hits a certain percentage threshold, Adrenaline is triggered, granting you various buffs that help you escape and recoup.
 
-Heavy Armor 🔶
+## Heavy Armor 🔶
 Description
 Heavy Armor represents how well you are able to protect yourself using highly protective, but heavier armor. Heavy Armor significantly slows you down but is much better for the player that prefers staying in battle and dealing as much damage as they can, but will put you at a disadvantage should you ever need to retreat.
 
