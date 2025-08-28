@@ -1,8 +1,7 @@
 # **Upgrades**
-Each piece of equipment from the starts gets 3 upgrade slots, which you can fill however you want from a pretty decent selection of upgrades.
-First, you can add more upgrade slots to the item with the following recipes, up to 6 per item.
+Each piece of equipment from the starts gets 1 upgrade slots, which you can fill however you want from a pretty decent selection of upgrades.
 
-Most upgrades can be applied up to 5 times, they do stack!
+they do stack if you are able to obtain more on top of the items
 
 ## All the upgrades
 ## Anything
